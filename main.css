@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  background: linear-gradient(135deg, #ffc1da, #ffe6f1);
+  overflow: hidden;
+}
+
+/* card chính */
+.card {
+  width: 350px;
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(255, 105, 180, 0.4);
+  animation: fade 1s ease;
+}
+
+/* banner */
+.banner {
+  color: #ff3f8e;
+  margin-bottom: 20px;
+}
+
+/* avatar */
+.avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #ff9ec9;
+  transition: 0.4s;
+}
+
+/* hover avatar */
+.avatar img:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* tên */
+h2 {
+  color: #ff4fa3;
+  margin: 10px 0;
+}
+
+/* lời chúc */
+.message {
+  background: #ffeaf3;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+  transition: 0.4s;
+}
+
+/* hover lời chúc */
+.message:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 20px rgba(255, 0, 120, 0.3);
+}
+
+/* hiệu ứng xuất hiện */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* trái tim bay */
+body::before {
+  content: "💖 💕 💗 💞 💓";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  animation: heart 4s infinite;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #ff9ecf, #ffc0cb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  width: 90%;
+  max-width: 420px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+
+@keyframes heart {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -100px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -200px);
+  }
+}
+@media (max-width: 480px) {
+  .card {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .banner {
+    font-size: 20px;
+  }
+
+  .avatar img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .message p {
+    font-size: 15px;
+  }
+}
